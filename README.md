@@ -16,6 +16,12 @@ These are copies of real client projects, rebuilt with fictional brands and data
 | [turnero-demo](https://github.com/Javiier21/turnero-demo) | Barbershop booking system with an admin panel | Next.js, TypeScript, Tailwind CSS |
 | [grow-store-demo](https://github.com/Javiier21/grow-store-demo) | Online store and back office: catalog, orders, stock and restocking | React, Vite, TypeScript, Tailwind CSS |
 
+### Personal product: Korten
+
+A Windows desktop app that records gameplay, finds the best moments and exports vertical shorts with subtitles, ready for TikTok, Shorts and Reels. Free beta: [download page](https://github.com/kortenapp-team/korten) · [landing](https://korten-web.pages.dev).
+
+Built with Electron, React and TypeScript, a native Rust module for Windows audio capture, and a Python engine with local speech-to-text (faster-whisper on the GPU), OCR and ffmpeg. The app's source code is private.
+
 You can see more client websites on [Behance](https://www.behance.net/javierruizdev).
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/javiiruiz/) · javii.ern18@gmail.com
